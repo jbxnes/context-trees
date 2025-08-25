@@ -1,0 +1,3 @@
+datasets==4.0.0+computecanada
+torch==2.7.1+computecanada
+transformers==4.55.4
